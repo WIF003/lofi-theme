@@ -1,0 +1,11 @@
+@define-color bar-bg rgba(0, 0, 0, 0);
+
+@define-color main-bg #050417; /* Se recomienda mantener oscuro para legibilidad */
+@define-color main-fg #ffffff;
+
+/* --- CAMBIOS A ROSA PASTEL --- */
+@define-color wb-act-bg #FFB7C5;  /* Rosa pastel para selección/activo (antes #351759) */
+@define-color wb-act-fg #591735;  /* Texto oscuro para contraste sobre rosa (antes #ffffff) */
+
+@define-color wb-hvr-bg #FFD1DC;  /* Rosa pastel claro para hover (antes #7aa2f7) */
+@define-color wb-hvr-fg #591735;  /* Texto oscuro para contraste (antes #cfc9c2) */   
